@@ -32,3 +32,8 @@ src/
 ├── pages/        # Telas principais (Login.jsx)
 ├── styles/       # Arquivos CSS estilizados
 └── App.jsx       # Gerenciamento de rotas e Toasts
+
+👤 Autor
+Desenvolvido por Kauã Henrique 
+
+Este repositório faz parte do ecossistema Cofre-API.
