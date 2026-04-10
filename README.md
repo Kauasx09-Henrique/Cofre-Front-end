@@ -1,16 +1,34 @@
-# React + Vite
+# 🎨 Cofre - Front-end
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface moderna e minimalista desenvolvida em **React** para o sistema de gerenciamento de senhas. O foco principal deste projeto foi criar uma experiência de usuário (UX) limpa, utilizando conceitos de design moderno e feedbacks visuais em tempo real.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias e Bibliotecas
 
-## React Compiler
+* **React.js** (Vite)
+* **Lucide React**: Ícones minimalistas e elegantes.
+* **React Toastify**: Sistema de notificações profissionais (toasts).
+* **Axios**: Cliente HTTP para comunicação com a API Java.
+* **CSS Moderno**: Layout responsivo com foco em tipografia e espaçamento.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Destaques do Projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Interface Minimalista**: Design focado no que importa, sem distrações.
+* **Toggle de Senha**: Funcionalidade de visualização de senha para melhor usabilidade.
+* **Modo Dual**: Alternância fluida entre Login e Cadastro no mesmo componente.
+* **Feedbacks Visuais**: Notificações dinâmicas para sucesso ou erro em cada operação.
+
+---
+
+## 📁 Estrutura do Projeto
+
+```text
+src/
+├── components/   # Componentes reutilizáveis
+├── config/       # Configuração do Axios/API
+├── pages/        # Telas principais (Login.jsx)
+├── styles/       # Arquivos CSS estilizados
+└── App.jsx       # Gerenciamento de rotas e Toasts
